@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yahuza umar | Full-Stack Developer & Telegram Bot Specialist</title>
+    <meta name="description" content="Full-stack developer specializing in Telegram bots, Next.js, React, and crypto/blockchain automation solutions">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body class="bg-slate-950 text-gray-100 font-sans antialiased">
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 backdrop-blur-lg bg-slate-950/80 border-b border-slate-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="text-xl font-bold bg-gradient-to-r from-blue-400 to-emerald-400 bg-clip-text text-transparent">
+                   Big Spidey
+                </a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="nav-link text-gray-400 hover:text-white transition-colors text-sm font-medium">About</a>
+                    <a href="#skills" class="nav-link text-gray-400 hover:text-white transition-colors text-sm font-medium">Skills</a>
+                    <a href="#projects" class="nav-link text-gray-400 hover:text-white transition-colors text-sm font-medium">Projects</a>
+                    <a href="#experience" class="nav-link text-gray-400 hover:text-white transition-colors text-sm font-medium">Experience</a>
+                    <a href="#contact" class="px-4 py-2 bg-blue-600 hover:bg-blue-500 text-white rounded-lg text-sm font-medium transition-colors">Contact</a>
+                </div>
+                <button id="menu-btn" class="md:hidden text-gray-400">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden fixed inset-0 bg-slate-950 z-40 pt-20 px-4">
+        <div class="flex flex-col space-y-4">
+            <a href="#about" class="text-gray-400 hover:text-white text-lg py-2 border-b border-slate-800">About</a>
+            <a href="#skills" class="text-gray-400 hover:text-white text-lg py-2 border-b border-slate-800">Skills</a>
+            <a href="#projects" class="text-gray-400 hover:text-white text-lg py-2 border-b border-slate-800">Projects</a>
+            <a href="#experience" class="text-gray-400 hover:text-white text-lg py-2 border-b border-slate-800">Experience</a>
+            <a href="#contact" class="text-gray-400 hover:text-white text-lg py-2 border-b border-slate-800">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-16 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-blue-900/20 via-transparent to-emerald-900/20"></div>
+        <div class="absolute top-20 left-10 w-72 h-72 bg-blue-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl"></div>
+        
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <div class="mb-6 inline-flex items-center px-4 py-2 bg-slate-800/50 rounded-full border border-slate-700/50">
+                <span class="w-2 h-2 bg-emerald-400 rounded-full mr-2 animate-pulse"></span>
+                <span class="text-sm text-gray-400">Available for freelance projects</span>
+            </div>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-6">
+                Hi, I'm <span class="bg-gradient-to-r from-blue-400 via-cyan-400 to-emerald-400 bg-clip-text text-transparent">Yahuza Umar</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 mb-8 max-w-2xl mx-auto">
+                Full-Stack Developer & <span class="text-emerald-400">Telegram Bot Specialist</span>
+            </p>
+            <p class="text-gray-500 mb-10 max-w-xl mx-auto">
+                Building powerful automation bots and high-performance web applications for crypto startups and modern businesses.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <a href="#projects" class="px-6 py-3 bg-gradient-to-r from-blue-600 to-emerald-600 hover:from-blue-500 hover:to-emerald-500 text-white rounded-lg font-medium transition-all hover:scale-105">
+                    View Projects
+                </a>
+                <a href="#contact" class="px-6 py-3 border border-slate-600 hover:border-slate-400 text-gray-300 hover:text-white rounded-lg font-medium transition-all">
+                    Get In Touch
+                </a>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-sm text-gray-500">
+                <span class="flex items-center"><i data-feather="code" class="w-4 h-4 mr-2 text-blue-400"></i>Next.js</span>
+                <span class="flex items-center"><i data-feather="cpu" class="w-4 h-4 mr-2 text-emerald-400"></i>Node.js</span>
+                <span class="flex items-center"><i data-feather="box" class="w-4 h-4 mr-2 text-cyan-400"></i>TypeScript</span>
+                <span class="flex items-center"><i data-feather="send" class="w-4 h-4 mr-2 text-purple-400"></i>Telegram API</span>
+            </div>
+        </div>
+        
+        <a href="#about" class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-gray-500 animate-bounce">
+            <i data-feather="chevron-down" class="w-6 h-6"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                <div class="lg:w-1/2">
+                    <div class="relative">
+                        <div class="w-full max-w-md aspect-square bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl overflow-hidden border border-slate-700/50">
+                            <img src="./assets/spider-logo.jpg" alt="Profile" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 bg-slate-800 border border-slate-700 rounded-xl p-4 shadow-xl">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 bg-gradient-to-br from-blue-600 to-emerald-600 rounded-lg flex items-center justify-center">
+                                    <i data-feather="code-2" class="w-6 h-6 text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-400">Experience</p>
+                                    <p class="text-xl font-bold">3+ Years</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <span class="text-emerald-400 text-sm font-semibold tracking-wider uppercase">About Me</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-6">Passionate Developer & Problem Solver</h2>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        I'm a full-stack developer with deep expertise in building Telegram bots and modern web applications. My journey started with automation scripts, and I've since evolved into creating sophisticated bots that handle thousands of daily users for crypto startups.
+                    </p>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        I specialize in Next.js for performant web applications and Node.js/TypeScript for robust backend systems. I love tackling complex challenges and collaborating with international teams to deliver impactful solutions.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center">
+                                <i data-feather="check" class="w-5 h-5 text-blue-400"></i>
+                            </div>
+                            <span class="text-gray-300">5+ Telegram Bots</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-emerald-500/10 rounded-lg flex items-center justify-center">
+                                <i data-feather="check" class="w-5 h-5 text-emerald-400"></i>
+                            </div>
+                            <span class="text-gray-300">10+ Web Projects</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-cyan-500/10 rounded-lg flex items-center justify-center">
+                                <i data-feather="check" class="w-5 h-5 text-cyan-400"></i>
+                            </div>
+                            <span class="text-gray-300">Crypto Expert</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-purple-500/10 rounded-lg flex items-center justify-center">
+                                <i data-feather="check" class="w-5 h-5 text-purple-400"></i>
+                            </div>
+                            <span class="text-gray-300">Global Teams</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 px-4 sm:px-6 lg:px-8 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-emerald-400 text-sm font-semibold tracking-wider uppercase">My Skills</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2">Technologies & Expertise</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Frontend -->
+                <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 hover:border-blue-500/50 transition-all group">
+                    <div class="w-14 h-14 bg-blue-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-feather="monitor" class="w-7 h-7 text-blue-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Frontend</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400">React.js</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden">
+                                <div class="w-[90%] h-full bg-blue-500 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400">Next.js</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden">
+                                <div class="w-[95%] h-full bg-blue-500 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400">TypeScript</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden">
+                                <div class="w-[85%] h-full bg-blue-500 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400">Tailwind CSS</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden">
+                                <div class="w-[90%] h-full bg-blue-500 rounded-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 hover:border-emerald-500/50 transition-all group">
+                    <div class="w-14 h-14 bg-emerald-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-feather="server" class="w-7 h-7 text-emerald-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Backend</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400">Node.js</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden">
+                                <div class="w-[95%] h-full bg-emerald-500 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400">Express.js</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden">
+                                <div class="w-[90%] h-full bg-emerald-500 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400">REST APIs</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden">
+                                <div class="w-[92%] h-full bg-emerald-500 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400">Databases</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden">
+                                <div class="w-[85%] h-full bg-emerald-500 rounded-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Telegram Bots -->
+                <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 hover:border-purple-500/50 transition-all group">
+                    <div class="w-14 h-14 bg-purple-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-feather="send" class="w-7 h-7 text-purple-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Telegram Bots</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400">Bot API</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden">
+                                <div class="w-[98%] h-full bg-purple-500 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400">Webhooks</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden">
+                                <div class="w-[90%] h-full bg-purple-500 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400">Automation</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden">
+                                <div class="w-[95%] h-full bg-purple-500 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400">Integrations</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden">
+                                <div class="w-[88%] h-full bg-purple-500 rounded-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-emerald-400 text-sm font-semibold tracking-wider uppercase">Portfolio</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2">Featured Projects</h2>
+            </div>
+
+            <!-- Telegram Bots -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-semibold mb-8 flex items-center">
+                    <i data-feather="send" class="w-6 h-6 text-purple-400 mr-3"></i>
+                    Telegram Bot Projects
+                </h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Referral Bot -->
+                    <div class="group bg-slate-800/50 border border-slate-700/50 rounded-xl overflow-hidden hover:border-purple-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-purple-900/50 to-blue-900/50 relative overflow-hidden">
+                            <img src="http://static.photos/abstract/640x360/45" alt="Referral Bot" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i data-feather="users" class="w-16 h-16 text-white opacity-80 group-hover:scale-110 transition-transform"></i>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2">Referral Bot</h4>
+                            <p class="text-gray-400 mb-4">
+                                Multi-level referral system with automated commission distribution, analytics dashboard, and payout management.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs rounded-full">Node.js</span>
+                                <span class="px-3 py-1 bg-emerald-500/10 text-emerald-400 text-xs rounded-full">Telegram API</span>
+                                <span class="px-3 py-1 bg-purple-500/10 text-purple-400 text-xs rounded-full">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Volume Bot -->
+                    <div class="group bg-slate-800/50 border border-slate-700/50 rounded-xl overflow-hidden hover:border-purple-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-emerald-900/50 to-cyan-900/50 relative overflow-hidden">
+                            <img src="http://static.photos/abstract/640x360/67" alt="Volume Bot" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i data-feather="activity" class="w-16 h-16 text-white opacity-80 group-hover:scale-110 transition-transform"></i>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2">Volume Trading Bot</h4>
+                            <p class="text-gray-400 mb-4">
+                                Automated trading bot that analyzes market volume patterns and executes trades based on custom algorithmic strategies.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs rounded-full">TypeScript</span>
+                                <span class="px-3 py-1 bg-yellow-500/10 text-yellow-400 text-xs rounded-full">Binance API</span>
+                                <span class="px-3 py-1 bg-red-500/10 text-red-400 text-xs rounded-full">Redis</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Buy Alert Bot -->
+                    <div class="group bg-slate-800/50 border border-slate-700/50 rounded-xl overflow-hidden hover:border-purple-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-orange-900/50 to-red-900/50 relative overflow-hidden">
+                            <img src="http://static.photos/abstract/640x360/89" alt="Buy Alert Bot" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i data-feather="bell" class="w-16 h-16 text-white opacity-80 group-hover:scale-110 transition-transform"></i>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2">Buy Alert Bot</h4>
+                            <p class="text-gray-400 mb-4">
+                                Real-time monitoring bot that tracks token purchases and sends instant alerts to community members with detailed transaction data.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs rounded-full">Node.js</span>
+                                <span class="px-3 py-1 bg-cyan-500/10 text-cyan-400 text-xs rounded-full">WebSockets</span>
+                                <span class="px-3 py-1 bg-orange-500/10 text-orange-400 text-xs rounded-full">Ethers.js</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Voting Bot -->
+                    <div class="group bg-slate-800/50 border border-slate-700/50 rounded-xl overflow-hidden hover:border-purple-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-pink-900/50 to-purple-900/50 relative overflow-hidden">
+                            <img src="http://static.photos/abstract/640x360/234" alt="Voting Bot" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i data-feather="check-square" class="w-16 h-16 text-white opacity-80 group-hover:scale-110 transition-transform"></i>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2">Community Voting Bot</h4>
+                            <p class="text-gray-400 mb-4">
+                                Secure voting system for community decisions with anti-manipulation measures, result visualization, and history tracking.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs rounded-full">Python</span>
+                                <span class="px-3 py-1 bg-emerald-500/10 text-emerald-400 text-xs rounded-full">Telegram API</span>
+                                <span class="px-3 py-1 bg-purple-500/10 text-purple-400 text-xs rounded-full">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Web Projects -->
+            <div>
+                <h3 class="text-2xl font-semibold mb-8 flex items-center">
+                    <i data-feather="globe" class="w-6 h-6 text-blue-400 mr-3"></i>
+                    Web Development Projects
+                </h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- E-commerce Dashboard -->
+                    <div class="group bg-slate-800/50 border border-slate-700/50 rounded-xl overflow-hidden hover:border-blue-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-blue-900/50 to-indigo-900/50 relative overflow-hidden">
+                            <img src="http://static.photos/office/640x360/56" alt="E-commerce Dashboard" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i data-feather="shopping-cart" class="w-16 h-16 text-white opacity-80 group-hover:scale-110 transition-transform"></i>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2">E-commerce Dashboard</h4>
+                            <p class="text-gray-400 mb-4">
+                                Full-featured admin dashboard with real-time analytics, inventory management, order processing, and customer insights.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs rounded-full">Next.js</span>
+                                <span class="px-3 py-1 bg-emerald-500/10 text-emerald-400 text-xs rounded-full">TypeScript</span>
+                                <span class="px-3 py-1 bg-cyan-500/10 text-cyan-400 text-xs rounded-full">Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio CMS -->
+                    <div class="group bg-slate-800/50 border border-slate-700/50 rounded-xl overflow-hidden hover:border-blue-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-cyan-900/50 to-teal-900/50 relative overflow-hidden">
+                            <img src="http://static.photos/office/640x360/78" alt="Portfolio CMS" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i data-feather="briefcase" class="w-16 h-16 text-white opacity-80 group-hover:scale-110 transition-transform"></i>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2">Portfolio CMS</h4>
+                            <p class="text-gray-400 mb-4">
+                                Headless content management system for creatives to showcase work with drag-and-drop editor and instant publishing.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs rounded-full">React</span>
+                                <span class="px-3 py-1 bg-gray-500/10 text-gray-400 text-xs rounded-full">Node.js</span>
+                                <span class="px-3 py-1 bg-pink-500/10 text-pink-400 text-xs rounded-full">GraphQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-24 px-4 sm:px-6 lg:px-8 bg-slate-900/50">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-emerald-400 text-sm font-semibold tracking-wider uppercase">Experience</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2">Professional Journey</h2>
+            </div>
+            
+            <div class="space-y-8">
+                <!-- Experience Item 1 -->
+                <div class="relative pl-8 border-l-2 border-slate-700 hover:border-blue-500 transition-colors">
+                    <div class="absolute -left-2 top-0 w-4 h-4 bg-blue-500 rounded-full border-4 border-slate-950"></div>
+                    <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 hover:border-blue-500/50 transition-all">
+                        <span class="text-emerald-400 text-sm font-medium">2022 - Present</span>
+                        <h3 class="text-xl font-bold mt-1">Telegram Bot Developer</h3>
+                        <p class="text-gray-400 mt-1">Crypto & Blockchain Startups</p>
+                        <p class="text-gray-500 mt-4">
+                            Developed and maintained multiple Telegram bots for automation, alerts, and community engagement. Built referral systems, volume trading bots, buy alert bots, and community voting solutions. Collaborated with international teams to deliver scalable bot infrastructure.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Experience Item 2 -->
+                <div class="relative pl-8 border-l-2 border-slate-700 hover:border-emerald-500 transition-colors">
+                    <div class="absolute -left-2 top-0 w-4 h-4 bg-emerald-500 rounded-full border-4 border-slate-950"></div>
+                    <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 hover:border-emerald-500/50 transition-all">
+                        <span class="text-emerald-400 text-sm font-medium">2021 - 2022</span>
+                        <h3 class="text-xl font-bold mt-1">Full-Stack Developer</h3>
+                        <p class="text-gray-400 mt-1">Digital Agency</p>
+                        <p class="text-gray-500 mt-4">
+                            Developed several web applications using Next.js with focus on SSR and performance optimization. Built backend APIs and full-stack systems. Worked within large development teams following structured workflows and collaboration practices.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Experience Item 3 -->
+                <div class="relative pl-8 border-l-2 border-slate-700 hover:border-purple-500 transition-colors">
+                    <div class="absolute -left-2 top-0 w-4 h-4 bg-purple-500 rounded-full border-4 border-slate-950"></div>
+                    <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 hover:border-purple-500/50 transition-all">
+                        <span class="text-emerald-400 text-sm font-medium">2020 - 2021</span>
+                        <h3 class="text-xl font-bold mt-1">Frontend Developer</h3>
+                        <p class="text-gray-400 mt-1">Tech Startup</p>
+                        <p class="text-gray-500 mt-4">
+                            Strong experience with React.js UI development, creating responsive and interactive user interfaces. Contributed to shared projects with international developers, implementing modern frontend best practices.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-emerald-400 text-sm font-semibold tracking-wider uppercase">Contact</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2">Let's Work Together</h2>
+                <p class="text-gray-400 mt-4 max-w-xl mx-auto">
+                    I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <a href="mailto:hello@alexchen.dev" class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 text-center hover:border-blue-500/50 transition-all group">
+                    <div class="w-14 h-14 bg-blue-500/10 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i data-feather="mail" class="w-6 h-6 text-blue-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">Email</h3>
+                    <p class="text-gray-400 text-sm">Yahuzaspidey@gmail.com</p>
+                </a>
+                <a href="https://t.me/iconicspidey96" target="_blank" class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 text-center hover:border-emerald-500/50 transition-all group">
+                    <div class="w-14 h-14 bg-emerald-500/10 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i data-feather="send" class="w-6 h-6 text-emerald-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">Telegram</h3>
+                    <p class="text-gray-400 text-sm">@iconicspidey96</p>
+                </a>
+                <a href="https://github.com/iconicspidey" target="_blank" class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 text-center hover:border-purple-500/50 transition-all group">
+                    <div class="w-14 h-14 bg-purple-500/10 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i data-feather="github" class="w-6 h-6 text-purple-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">GitHub</h3>
+                    <p class="text-gray-400 text-sm">github.com/iconicspidey</p>
+                </a>
+            </div>
+
+            <form class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-8">
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-400 mb-2">Name</label>
+                        <input type="text" id="name" class="w-full px-4 py-3 bg-slate-900/50 border border-slate-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition text-white" placeholder="Your name">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-400 mb-2">Email</label>
+                        <input type="email" id="email" class="w-full px-4 py-3 bg-slate-900/50 border border-slate-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition text-white" placeholder="your@email.com">
+                    </div>
+                </div>
+                <div class="mb-6">
+                    <label for="subject" class="block text-sm font-medium text-gray-400 mb-2">Subject</label>
+                    <input type="text" id="subject" class="w-full px-4 py-3 bg-slate-900/50 border border-slate-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition text-white" placeholder="Project inquiry">
+                </div>
+                <div class="mb-6">
+                    <label for="message" class="block text-sm font-medium text-gray-400 mb-2">Message</label>
+                    <textarea id="message" rows="5" class="w-full px-4 py-3 bg-slate-900/50 border border-slate-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition text-white resize-none" placeholder="Tell me about your project..."></textarea>
+                </div>
+                <button type="submit" class="w-full bg-gradient-to-r from-blue-600 to-emerald-600 hover:from-blue-500 hover:to-emerald-500 text-white px-6 py-4 rounded-lg font-medium transition-all hover:scale-[1.02]">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-4 sm:px-6 lg:px-8 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <span class="text-xl font-bold bg-gradient-to-r from-blue-400 to-emerald-400 bg-clip-text text-transparent">Big Spidey</span>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="https://github.com/iconicspidey" target="_blank" class="text-gray-500 hover:text-blue-400 transition-colors">
+                        <i data-feather="github" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://x.com/iconicspidey" target="_blank" class="text-gray-500 hover:text-blue-400 transition-colors">
+                        <i data-feather="X" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/bigspidey/" target="_blank" class="text-gray-500 hover:text-blue-400 transition-colors">
+                        <i data-feather="linkedin" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://t.me/iconicspidey96" target="_blank" class="text-gray-500 hover:text-emerald-400 transition-colors">
+                        <i data-feather="send" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="mt-8 text-center text-gray-500 text-sm">
+                &copy; 2026 Big Spidey. Built with Next.js, TypeScript & Tailwind CSS.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+<!-- <script src="https://huggingface.co/deepsite/deepsite-badge.js"></script> -->
+</body>
+</html>
